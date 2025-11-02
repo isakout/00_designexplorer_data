@@ -1,0 +1,3 @@
+in:performance_baie,out:Fs_baie,out:Tl_baie,out:ALJhqe_min80(%),out:B_chaud(kWh/m²),out:Pmax_ch(W/m²),out:B_froid(kWh/m²),out:Pmax_fr(W/m²),out:Top<20(h),out:Top>25(h),img_1,img_2,img_3,img_4,img_5
+0,0.50,0.7,72.1,0.3,8.3,6.2,54,Double click to edit panel content…,Double click to edit panel content…,performance_baie0_iso_flj.png,performance_baie0_iso_alj.png,performance_baie0_graphs1.png,performance_baie0_graphs2.png,performance_baie0_graphs3.png
+1,0.28,0.6,66.6,0.3,8.3,6.2,54,Double click to edit panel content…,Double click to edit panel content…,performance_baie1_iso_flj.png,performance_baie1_iso_alj.png,performance_baie1_graphs1.png,performance_baie1_graphs2.png,performance_baie1_graphs3.png
